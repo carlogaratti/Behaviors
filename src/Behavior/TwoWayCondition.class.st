@@ -38,8 +38,8 @@ TwoWayCondition >> accept: aVisitor [
 TwoWayCondition >> eval [
 
 	|  exit |
-	exit := nodeMap at: (conditionUnderTest eval result).
-	result := exit eval result.
+	exit := nodeMap at: (conditionUnderTest eval).
+	result := exit eval .
 	^ exit
 ]
 
